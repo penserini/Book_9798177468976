@@ -33,7 +33,7 @@ La presenza nel catalogo indica che il progetto è trattato nel libro; non impli
 | § 10.8 | Chatbot ibrido con Botpress | Conversazione, knowledge base e workflow guidato. | [PW_10_08_Chatbot_Botpress_v1.0.zip](PW/PW_10_08_Chatbot_Botpress_v1.0.zip) |
 | § 10.9 | PlantPhoto con Flowise | Integrazione di backend, workflow AI e supervisione umana. | [PW_10_09_PlantPhoto_Flowise_v1.0.zip](PW/PW_10_09_PlantPhoto_Flowise_v1.0.zip) |
 | § 10.10 | Client Python e Tkinter per PlantPhoto | Client grafico per interagire con il progetto PlantPhoto. | [PW_10_10_PlantPhoto_Client_Tkinter_v1.0.zip](PW/PW_10_10_PlantPhoto_Client_Tkinter_v1.0.zip) |
-| § 11.1–11.20; struttura software § 11.13 | H2O_piante | Applicazione AIoT per monitoraggio e irrigazione: firmware, backend, interfacce e servizio AI. | [PW_11_H2O_Piante_v1.0.zip](PW/PW_11_H2O_Piante_v1.0.zip) |
+| § 11.1–11.20; struttura software § 11.13 | H2O_piante | Applicazione AIoT per monitoraggio e irrigazione: firmware, backend, interfacce e servizio AI. La versione 1.1 migliora la stabilità delle connessioni Wi-Fi tra PC ed ESP32 quando si utilizza l’hotspot di uno smartphone. | [PW_11_H2O_Piante_v1.0.zip](PW/PW_11_H2O_Piante_v1.0.zip) <br> [PW_11_H2O_Piante_v1.1.zip](PW/PW_11_H2O_Piante_v1.1.zip) |
 
 Questo primo catalogo privilegia progetti applicativi e casi di studio. Le esercitazioni brevi denominate Project Work nel volume potranno essere raccolte in pacchetti per capitolo. Le estensioni proposte nel testo devono essere distinte dalle funzionalità effettivamente presenti negli archivi.
 
