@@ -23,6 +23,7 @@ La presenza nel catalogo indica che il progetto è trattato nel libro; non impli
 | § 3.10 | Fattoriale: ricorsione e iterazione | Confronto tra implementazioni e prestazioni del fattoriale. | [PW_03_10_Fattoriale_v1.0.zip](PW/PW_03_10_Fattoriale_v1.0.zip) |
 | § 4.9 | Sistema di gestione scolastica | Applicazione dei principi della programmazione a oggetti. | [PW_04_09_Gestione_Scolastica_v1.0.zip](PW/PW_04_09_Gestione_Scolastica_v1.0.zip) |
 | § 5.17 | Interfaccia grafica con Qt Designer | Project-work conclusivo sulla costruzione di una GUI Python. | [PW_05_17_GUI_Qt_v1.0.zip](PW/PW_05_17_GUI_Qt_v1.0.zip) |
+| § 6.1–6.12 | Alberi N-ari: DFS e BFS | Costruzione e rappresentazione di un albero N-ario in Python; visite DFS preorder, DFS postorder e BFS; codice e output completo in TXT. | [PW_06_01_Alberi_Nari_DFS_BFS_v1.0.zip](PW/PW_06_01_Alberi_Nari_DFS_BFS_v1.0.zip) |
 | § 8.12 | Previsione del prezzo di una casa | Regressione e implementazione Python. | [PW_08_12_Prezzo_Casa_v1.0.zip](PW/PW_08_12_Prezzo_Casa_v1.0.zip) |
 | § 8.19; approfondimenti § 8.15–8.21 | AI-Player TicTacToe in Java | Albero di gioco, ricorsione e MinMax; estensioni adattive e Q-Learning discusse nel testo. | [PW_08_19_TicTacToe_Java_v1.0.zip](PW/PW_08_19_TicTacToe_Java_v1.0.zip) |
 | § 8.27; basi § 8.23–8.26 | Perceptron e dataset Iris | Training, epoche, errori e frontiera decisionale. | [PW_08_27_Perceptron_Iris_v1.0.zip](PW/PW_08_27_Perceptron_Iris_v1.0.zip) |
